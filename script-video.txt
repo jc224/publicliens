@@ -1,0 +1,70 @@
+Utilise HyperFrames pour créer une vidéo publicitaire de démonstration de l'application Fangnie IA, d'une durée de 60 secondes.
+
+Public : commerçants, entrepreneurs et petites entreprises en Guinée.
+Format : vertical 9:16 (1080 × 1920).
+Langue : français. Voix off claire et dynamique, sous-titres en français, musique légère qui ne couvre pas la voix.
+Style : moderne et clair. Jaune #F2B705, noir #17140F, blanc cassé #F7F5F0. Titres en police Sora, textes en police Inter.
+Site : fangnie.com
+
+IMAGES JOINTES À CE MESSAGE (à utiliser telles quelles)
+1-logo.png : logo, version pour fond clair
+2-accueil.png : écran Accueil
+3-validations.png : écran Validations
+4-reseaux-sociaux.png : écran Réseaux sociaux
+5-vente.png : écran Vente
+6-rendez-vous.png : écran Rendez-vous
+Envoie d'abord ces fichiers dans HyperFrames avec son outil d'envoi de fichiers, puis utilise les adresses obtenues. Si tu ne peux pas les envoyer, ou si une image manque ou ne s'ouvre pas, préviens-moi avant de générer.
+
+PRÉSENTATION
+Les captures apparaissent dans un cadre de téléphone simple. Les sous-titres sont en bas, hors du cadre, et ne cachent jamais l'écran de l'application. Les transitions sont courtes et sobres.
+
+SCÈNE 1 (0-6 s) : accroche
+Image : aucune, fond noir #17140F.
+Mouvement : les mots arrivent un par un, « pas le temps ? » en jaune.
+Texte : « Publier, répondre, relancer… pas le temps ? »
+Voix : « Publier, répondre à vos clients, les relancer… Vous n'avez pas le temps ? »
+
+SCÈNE 2 (6-12 s) : présentation
+Image : 1-logo.png sur fond blanc cassé #F7F5F0.
+Mouvement : apparition douce du logo, puis un trait jaune dessous.
+Voix : « Fangnie IA met à votre service une équipe d'assistants. »
+
+SCÈNE 3 (12-21 s) : accueil
+Image : 2-accueil.png.
+Mouvement : zoom sur les quatre chiffres, puis sur le bloc « Aïcha · Assistante ».
+Texte, en petit : « Données de démonstration »
+Voix : « Sur l'accueil, suivez votre activité et posez vos questions à Aïcha, votre assistante. »
+
+SCÈNE 4 (21-33 s) : validation, moment principal
+Image : 3-validations.png.
+Mouvement : zoom sur le message de la première demande, puis sur le bouton « Valider », puis bref passage sur le bouton « Refuser ». Rester sur la première demande : ne pas montrer le bas de la capture (vidéo en chargement et avertissement rouge).
+Texte : « Vous gardez la main »
+Voix : « Les messages et publications préparés attendent votre accord. Lisez, corrigez, puis validez. Ou refusez : rien ne part. »
+
+SCÈNE 5 (33-41 s) : réseaux sociaux
+Image : 4-reseaux-sociaux.png.
+Mouvement : zoom sur le bouton « Générer la semaine », puis descente sur les publications.
+Voix : « Bambo prépare vos publications de la semaine et propose des réponses aux commentaires. »
+
+SCÈNE 6 (41-48 s) : vente
+Image : 5-vente.png.
+Mouvement : descente lente sur les prospects et leurs étapes.
+Voix : « Mounir suit vos prospects et prépare vos relances et vos devis. »
+
+SCÈNE 7 (48-53 s) : rendez-vous
+Image : 6-rendez-vous.png.
+Mouvement : zoom sur la semaine et ses rendez-vous.
+Voix : « Et vos rendez-vous sont organisés selon vos horaires. »
+
+SCÈNE 8 (53-60 s) : appel à l'action
+Image : 1-logo.png sur fond blanc cassé #F7F5F0.
+Mouvement : l'adresse s'affiche en grand et reste fixe jusqu'à la fin.
+Texte : « Créez votre compte sur fangnie.com »
+Voix : « Fangnie IA : vos assistants préparent, vous décidez. Créez votre compte sur fangnie.com. »
+
+RÈGLES
+- N'invente aucun écran, aucune fonctionnalité, aucun chiffre ni témoignage.
+- Ne redessine pas et ne modifie pas le contenu des captures : seulement cadrage, zoom et défilement.
+- Les clients et la boutique des captures sont fictifs.
+- Prononciation : « Aïcha » se dit « A-i-cha », « IA » se dit « i-a ».
+- Le storyboard ci-dessus est validé : dès que les six images sont bien envoyées, lance la génération.
